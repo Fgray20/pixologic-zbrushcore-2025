@@ -70,3 +70,4 @@ Autosaves land in `Documents\ZBrushCore\QuickSave` by default, and the interval 
 ZBrushCore is a trademark of Pixologic, a Maxon company. ZBrushCore 2025 is a separate product from full ZBrush, and files, brushes, and plugins are not interchangeable between the two.
 
 <!-- m:a65c1d065b -->
+
